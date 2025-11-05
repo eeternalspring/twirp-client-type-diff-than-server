@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+package eeternalspring.shared;
+
+message Payload {
+	string content = 1;
+}

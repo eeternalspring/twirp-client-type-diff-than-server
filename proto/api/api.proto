@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package eeternalspring.api;
+
+import "proto/shared/shared.proto";
+
+service API {
+	rpc PostData(PostDataRequest) returns (PostDataResponse);
+}
+
+message Payload {
+	string content = 1;
+}
+
+message PostDataRequest {
+	repeated eeternalspring.shared.Payload data = 1;
+}
+
+message PostDataResponse {
+	bool success = 1;
+	string message = 2;
+}
